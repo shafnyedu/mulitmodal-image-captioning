@@ -1,0 +1,13 @@
+[project]
+name = "mulitmodal-image-captioning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "ipykernel>=6.31.0",
+    "matplotlib>=3.9.4",
+    "opencv-python>=4.13.0.92",
+    "plotly>=6.7.0",
+    "streamlit>=1.50.0",
+]
